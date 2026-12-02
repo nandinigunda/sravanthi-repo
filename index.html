@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sravanthi 💜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+    <div class="hearts"></div>
+
+    <!-- Welcome Section -->
+    <section class="hero">
+        <p class="small-text">A little surprise made with love 💜</p>
+
+        <h1>Happy Birthday</h1>
+        <h2>Sravanthi ✨</h2>
+
+        <p class="subtitle">
+            Today is all about you!
+        </p>
+
+        <button onclick="openSurprise()">
+            Open Your Surprise 🎁
+        </button>
+
+        <div class="scroll">↓ Scroll for more ↓</div>
+    </section>
+
+    <!-- Birthday Message -->
+    <section class="message-section" id="message">
+        <h2>A Message For You 💌</h2>
+
+        <div class="letter">
+            <p>Dear Sravanthi,</p>
+
+            <p>
+                Thank you for all our classroom memories
+                and endless chatting. Every little moment
+                has become a beautiful memory.
+            </p>
+
+            <p>
+                May your life always be filled with
+                happiness, laughter, success and endless
+                beautiful moments.
+            </p>
+
+            <p>
+                Keep smiling and keep being yourself! 💜
+            </p>
+
+            <h3>With love,</h3>
+            <h3>Nandini 💗</h3>
+        </div>
+    </section>
+
+    <!-- Friendship Memories -->
+    <section class="memories">
+        <h2>Our Little Memories 🌷</h2>
+
+        <div class="memory-container">
+            <div class="memory-card">
+                <span>📚</span>
+                <h3>Classroom Talks</h3>
+                <p>Those endless conversations in class!</p>
+            </div>
+
+            <div class="memory-card">
+                <span>😂</span>
+                <h3>Crazy Moments</h3>
+                <p>All those little moments that made us laugh.</p>
+            </div>
+
+            <div class="memory-card">
+                <span>💜</span>
+                <h3>Our Friendship</h3>
+                <p>Memories that will always be special.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery -->
+    <section class="gallery">
+        <h2>Our Beautiful Memories 📸</h2>
+        <p>Add your favourite pictures here!</p>
+
+        <div class="photo-container">
+            <img src="photos/photo1.jpg"
+                 alt="Our memory 1"
+                 onerror="this.outerHTML='<div class=&quot;photo-placeholder&quot;>📷<br>Add Photo 1</div>'">
+
+            <img src="photos/photo2.jpg"
+                 alt="Our memory 2"
+                 onerror="this.outerHTML='<div class=&quot;photo-placeholder&quot;>📷<br>Add Photo 2</div>'">
+
+            <img src="photos/photo3.jpg"
+                 alt="Our memory 3"
+                 onerror="this.outerHTML='<div class=&quot;photo-placeholder&quot;>📷<br>Add Photo 3</div>'">
+        </div>
+    </section>
+
+    <!-- Cake Section -->
+    
+<!-- Interactive Birthday Cake -->
+<section class="cake-section" id="birthday-cake">
+
+    <h2>Make a Wish, Sravanthi! 💜</h2>
+
+    <p class="cake-subtitle">
+        Close your eyes and make a beautiful wish ✨
+    </p>
+
+    <div class="cake-container">
+
+        <!-- Candle -->
+        <div class="candle">
+            <div class="flame" id="flame"></div>
+            <div class="candle-stick"></div>
+        </div>
+
+        <!-- Cake -->
+        <div class="cake-top"></div>
+        <div class="cake-middle"></div>
+        <div class="cake-bottom"></div>
+
+    </div>
+
+    <button id="blowButton" onclick="blowCandle()">
+        🌬️ Blow the Candle
+    </button>
+
+    <h2 id="birthdayMessage"></h2>
+
+    <p id="wish-text"></p>
+
+</section>
+
+
+    <!-- Final Surprise -->
+    <section class="final-section">
+        <h1>Stay Happy Always! 💜</h1>
+
+        <p>
+            Here's to another year of beautiful memories,
+            endless laughter and happiness.
+        </p>
+
+        <h2>Happy Birthday Once Again! 🎉</h2>
+
+        <p class="signature">Made with love by Nandini 💗</p>
+    </section>
+
+    <footer>
+        Made specially for Sravanthi ✨
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
